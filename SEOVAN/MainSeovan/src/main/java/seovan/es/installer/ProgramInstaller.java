@@ -183,7 +183,7 @@ public class ProgramInstaller implements Runnable {
 
         CreateTablesAnalStat = """
                            CREATE TABLE `authorities` (
-                             `id_authorities` INTEGER PRIMARY KEY,
+                             `id_authorities` INTEGER PRIMARY KEY AUTOINCREMENT,
                              `pricauthor` TEXT NOT NULL,
                              `otherauthor` TEXT NOT NULL
                            );""";
@@ -219,7 +219,7 @@ public class ProgramInstaller implements Runnable {
 
         CreateTablesAnalStat = """
                            CREATE TABLE `identification` (
-                             `id_identification` INTEGER PRIMARY KEY AUTOINCREMENT,
+                             `id_identification` INTEGER PRIMARY KEY AUTOINCREMENT ,
                              `dp_title` TEXT NOT NULL,
                              `dp_subtitleorothertitlepart` TEXT NOT NULL,
                              `dp_completenameform` TEXT NOT NULL,
@@ -271,7 +271,7 @@ public class ProgramInstaller implements Runnable {
 
         CreateTablesAnalStat = """
                            CREATE TABLE `list_geo_cover_table` (
-                             `idlist_geo_cover_table` INTEGER PRIMARY KEY AUTOINCREMENT,
+                             `idlist_geo_cover_table` INTEGER PRIMARY KEY AUTOINCREMENT ,
                              `geographicvoveritem` TEXT NOT NULL
                            );""";
         DBMSAP.ExecuteQueryTableDBWithOptions(CreateTablesAnalStat);
@@ -285,7 +285,7 @@ public class ProgramInstaller implements Runnable {
 
         CreateTablesAnalStat = """
                            CREATE TABLE `list_source_origin_table` (
-                             `idlist_source_origin_table` INTEGER PRIMARY KEY AUTOINCREMENT,
+                             `idlist_source_origin_table` INTEGER PRIMARY KEY AUTOINCREMENT ,
                              `originitem` TEXT DEFAULT NULL
                            );""";
         DBMSAP.ExecuteQueryTableDBWithOptions(CreateTablesAnalStat);
@@ -299,7 +299,7 @@ public class ProgramInstaller implements Runnable {
 
         CreateTablesAnalStat = """
                            CREATE TABLE `list_sourcecontents` (
-                             `id_sourcecontents` INTEGER PRIMARY KEY AUTOINCREMENT,
+                             `id_sourcecontents` INTEGER PRIMARY KEY AUTOINCREMENT ,
                              `sourcecontentsitem` TEXT NOT NULL
                            );""";
         DBMSAP.ExecuteQueryTableDBWithOptions(CreateTablesAnalStat);
@@ -344,7 +344,7 @@ public class ProgramInstaller implements Runnable {
 
         CreateTablesAnalStat = """
                            CREATE TABLE `sourceapplication` (
-                             `id_sourceapplication` INTEGER PRIMARY KEY,
+                             `id_sourceapplication` INTEGER PRIMARY KEY AUTOINCREMENT,
                              `utilsapplication` TEXT NOT NULL
                            );""";
         DBMSAP.ExecuteQueryTableDBWithOptions(CreateTablesAnalStat);
@@ -415,7 +415,7 @@ CONSTRAINT fk_elements_record_7 FOREIGN KEY (elements_tipification) REFERENCES t
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE actuality (
-id_actuality INTEGER PRIMARY KEY,
+id_actuality INTEGER PRIMARY KEY AUTOINCREMENT,
 publicationdate REAL NOT NULL DEFAULT '5.0',
 updated REAL NOT NULL DEFAULT '10.0'
 );""";
@@ -425,7 +425,7 @@ updated REAL NOT NULL DEFAULT '10.0'
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE authority (
-id_authority INTEGER PRIMARY KEY ,
+id_authority INTEGER PRIMARY KEY AUTOINCREMENT ,
 recognisedauthor REAL NOT NULL DEFAULT '10.0',
 authorsaffiliation REAL NOT NULL DEFAULT '5.0',
 author REAL NOT NULL DEFAULT '5.0'
@@ -436,7 +436,7 @@ author REAL NOT NULL DEFAULT '5.0'
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE objetivity (
-id_objetivity INTEGER PRIMARY KEY ,
+id_objetivity INTEGER PRIMARY KEY AUTOINCREMENT ,
 noncommercial REAL NOT NULL DEFAULT '10.0',
 clarityadsprecision REAL NOT NULL DEFAULT '5.0',
 withsesg REAL NOT NULL DEFAULT '5.0',
@@ -448,7 +448,7 @@ validatedinfo REAL NOT NULL DEFAULT '10.0'
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE publication (
-id_publication INTEGER PRIMARY KEY ,
+id_publication INTEGER PRIMARY KEY AUTOINCREMENT ,
 publisher REAL NOT NULL DEFAULT '5.0',
 publications_quality REAL NOT NULL DEFAULT '5.0'
 );""";
@@ -458,7 +458,7 @@ publications_quality REAL NOT NULL DEFAULT '5.0'
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE quality (
-id_quality INTEGER PRIMARY KEY ,
+id_quality INTEGER PRIMARY KEY AUTOINCREMENT ,
 orginfo REAL NOT NULL DEFAULT '10.0',
 tablesgraphics REAL NOT NULL DEFAULT '5.0',
 indexandrankings REAL NOT NULL DEFAULT '10.0'
@@ -469,7 +469,7 @@ indexandrankings REAL NOT NULL DEFAULT '10.0'
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE relevance (
-id_relevance INTEGER PRIMARY KEY ,
+id_relevance INTEGER PRIMARY KEY AUTOINCREMENT ,
 academic REAL NOT NULL DEFAULT '5.0',
 typeaware REAL NOT NULL DEFAULT '10.0',
 newandaddedvalue REAL NOT NULL DEFAULT '5.0'
@@ -480,7 +480,7 @@ newandaddedvalue REAL NOT NULL DEFAULT '5.0'
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
         CreateTablesEvalStat = """
 CREATE TABLE theweb (
-id_theweb INTEGER PRIMARY KEY ,
+id_theweb INTEGER PRIMARY KEY AUTOINCREMENT ,
 institutiionalandcientificresources REAL NOT NULL DEFAULT '5.0',
 accesibilityandusability REAL NOT NULL DEFAULT '5.0'
 );""";

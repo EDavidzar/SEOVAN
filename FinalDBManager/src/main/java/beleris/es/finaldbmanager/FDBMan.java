@@ -3083,19 +3083,13 @@ public class FDBMan {
 
         } catch (SQLException ex) { // ignore }
             ShowSQLExceptionError(ex, " Error al insertar datos en la base de datos desde el panel:" + sTmpDBTable);
-        } finally {
-            Close();
-
-        }
+        } 
 
         try {
             int iRes = stsSQL_Statement.executeUpdate();
 
         } catch (SQLException ex) { // ignore }
             ShowSQLExceptionError(ex, " Error al insertar datos en la base de datos desde el panel:" + sTmpDBTable);
-        } finally {
-            Close();
-
         }
     }
 

@@ -1390,10 +1390,10 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
     public void CreateAnalysisDataItem(int iIndexItem) {
         //this.repaint();
         CLAllObjectList<CL_DBCV> DBParameters = new CLAllObjectList<>();
-        String SQLOptions = "PRAGMA foreign_keys = OFF;";
+        String SQLOptions = "PRAGMA foreign_keys = ON;";
         DBMSAP.ExecuteQueryTableDBWithOptions(SQLOptions);
 
-        DBParameters.add(new CL_DBCV("id_authorities", Integer.toString(iIndexItem)));
+//        DBParameters.add(new CL_DBCV("id_authorities", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("pricauthor", getjMainAuthor().getText()));
         DBParameters.add(new CL_DBCV("otherauthor", getjOtherAuthor().getText()));
         DBMSAP.InsertDatainDB("authorities", DBParameters);
@@ -1402,7 +1402,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         }
 
         DBParameters.clear();
-        DBParameters.add(new CL_DBCV("id_contents", Integer.toString(iIndexItem)));
+        //   DBParameters.add(new CL_DBCV("id_contents", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("gendescript", getjContentGenDescrip().getText()));
         DBParameters.add(new CL_DBCV("contents", getjContentsContentsEnum().getText()));
         DBParameters.add(new CL_DBCV("mainextract", getjContentSignifExtract().getText()));
@@ -1411,14 +1411,14 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
             ShowDError("Error al introducir datos en la tabla : " + "contents");
         }
         DBParameters.clear();
-        DBParameters.add(new CL_DBCV("id_evaluation", Integer.toString(iIndexItem)));
+        //     DBParameters.add(new CL_DBCV("id_evaluation", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("scoreeval", getjEvalScore().getText()));
         DBMSAP.InsertDatainDB("evaluation", DBParameters);
         if (DBMSAP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "evaluation");
         }
         DBParameters.clear();
-        DBParameters.add(new CL_DBCV("id_identification", Integer.toString(iIndexItem)));
+        //    DBParameters.add(new CL_DBCV("id_identification", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("dp_title", getDpjMainTitle().getText()));
         DBParameters.add(new CL_DBCV("dp_subtitleorothertitlepart", getDpjIdentSubtitleorOtherTitlePart().getText()));
         DBParameters.add(new CL_DBCV("dp_completenameform", getDpjMainCompleteName().getText()));
@@ -1444,7 +1444,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
             ShowDError("Error al introducir datos en la tabla : " + "identification");
         }
         DBParameters.clear();
-        DBParameters.add(new CL_DBCV("id_sourceapplication", Integer.toString(iIndexItem)));
+        //    DBParameters.add(new CL_DBCV("id_sourceapplication", Integer.toString(iIndexItem)));
 
         DBParameters.add(new CL_DBCV("utilsapplication", getjAppUtil().getText()));
         DBMSAP.InsertDatainDB("sourceapplication", DBParameters);
@@ -1453,7 +1453,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         }
         DBParameters.clear();
 
-        DBParameters.add(new CL_DBCV("id_temclass", Integer.toString(iIndexItem)));
+        //    DBParameters.add(new CL_DBCV("id_temclass", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("genclass", getjClassTemGenClass().getText()));
         DBParameters.add(new CL_DBCV("specialclas", getjClassTemSpeClass().getText()));
         DBParameters.add(new CL_DBCV("descriptors", getjClassTemDescriptors().getText()));
@@ -1462,7 +1462,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
             ShowDError("Error al introducir datos en la tabla : " + "temclass");
         }
         DBParameters.clear();
-        DBParameters.add(new CL_DBCV("id_tipification", Integer.toString(iIndexItem)));
+        //   DBParameters.add(new CL_DBCV("id_tipification", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("level", Integer.toString(getjFromLevelTip().getSelectedIndex() + 1)));
         DBParameters.add(new CL_DBCV("content", Integer.toString(getjFromContentTip().getSelectedIndex() + 1)));
         DBParameters.add(new CL_DBCV("origin", Integer.toString(getjFromSourceTip().getSelectedIndex() + 1)));
@@ -1485,7 +1485,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         elements_tipification = DBMSAP.getLastRow("desidaniespsources.ttipification");*/
 
         DBParameters.clear();
-        DBParameters.add(new CL_DBCV("idelements_record", Integer.toString(iIndexItem)));
+        //   DBParameters.add(new CL_DBCV("idelements_record", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("elements_autorithies", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("elements_contents", Integer.toString(iIndexItem)));
         DBParameters.add(new CL_DBCV("elements_evaluation", Integer.toString(iIndexItem)));
@@ -1498,12 +1498,12 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         if (DBMSAP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "elements_record");
         }
-    /*    if (!DBMSAP.isbError()) {
+        /*    if (!DBMSAP.isbError()) {
             ShowDInfo("Datos de análisis de la fuente introducidos correctamente.");
         }*/
-        SQLOptions = "PRAGMA foreign_keys = ON;";
+        SQLOptions = "PRAGMA foreign_keys = OFF;";
         DBMSAP.ExecuteQueryTableDBWithOptions(SQLOptions);
-   
+
     }
 
     /**

@@ -556,6 +556,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
     private int IndexDataTotal = 1;
     private int DBToUse = 1;
     int XMLItemstoImport = 0;
+    boolean showanal = true;
 
     private XMLDataImport XMLDI = null;
     String XMLTemplate = "";
@@ -630,7 +631,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         for (int i = 0; i < XMLDI.getListofElements().size(); i++) {
             Document tmpDoc = XMLDI.getListofElements().get(i);
             if (tmpDoc != null) {
-                JSAP.ImportAnalisysPanelData(XMLDI, tmpDoc, i+IndexItemSource, getDBSystemToUse());
+                JSAP.ImportAnalisysPanelData(XMLDI, tmpDoc, i + IndexItemSource, getDBSystemToUse());
             }
         }
     }
@@ -639,11 +640,11 @@ public final class PrincipalWindowTopComponent extends TopComponent {
      *
      */
     public void ImportEvalData() {
-        
+
         for (int i = 0; i < XMLDI.getListofElements().size(); i++) {
             Document tmpDoc = XMLDI.getListofElements().get(i);
             if (tmpDoc != null) {
-                JSEP.ImportEvalPanelData(XMLDI, tmpDoc, i+IndexItemSource, getDBSystemToUse());
+                JSEP.ImportEvalPanelData(XMLDI, tmpDoc, i + IndexItemSource, getDBSystemToUse());
             }
         }
     }
@@ -662,6 +663,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         getjInnerSurfacePanel().repaint();
         getjInnerSurfacePanel().add(JSEP);
         getjInnerSurfacePanel().repaint();
+        showanal = false;
     }
 
     /**
@@ -678,6 +680,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         getjInnerSurfacePanel().repaint();
         getjInnerSurfacePanel().add(JSAP);
         getjInnerSurfacePanel().repaint();
+        showanal = true;
     }
 
     /**
@@ -749,7 +752,11 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         //   RegStr = String.format(" Registro %d / %d ", itmpIndexItemSource, IndexDataTotal);
         //  ShowAnalReg.setText(RegStr);
         //   ShowAnalReg.repaint();
-
+        if (showanal) {
+            JSAP.LoadAnalisisData(itmpIndexItemSource);
+        } else{
+            JSEP.LoadEvaluationData(itmpIndexItemSource);
+        }
     }
 
     int getRecordsCount() {
