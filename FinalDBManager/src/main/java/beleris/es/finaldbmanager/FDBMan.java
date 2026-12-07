@@ -1339,7 +1339,7 @@ public class FDBMan {
     public void SQLite_InsertDatainDB(String sTmpDBTable, CLDBColumnsList CL) {
 
         //int indextotal=CL.getElements().size();
-        String sSQLite_Statement = "INSERT INTO " +  sTmpDBTable + "  (";
+        String sSQLite_Statement = "INSERT INTO " + sTmpDBTable + "  (";
         ListIterator<CL_DBColumns> mlColIterador = CL.getElements().listIterator();
         while (mlColIterador.hasNext()) {
             CL_DBColumns Elemento = mlColIterador.next();
@@ -2606,6 +2606,7 @@ public class FDBMan {
         String sMySQL_Statement = "SELECT * FROM " + sDBName + "." + sTmpTable + ";";
         MySQL_SelectAllRecordWithDefinedStatement(sMySQL_Statement, null);
     }
+
     public void SQLite_SelectAllRecords(String sTmpTable) {
         String sSQLite_Statement = "SELECT * FROM " + sTmpTable + ";";
         MySQL_SelectAllRecordWithDefinedStatement(sSQLite_Statement, null);
@@ -2642,7 +2643,6 @@ public class FDBMan {
         PostgreSQL_SelectAllRecordWithDefinedStatement(sMySQL_Statement, null);
     }
 
-    
     /**
      *
      * @param sTable
@@ -3054,7 +3054,7 @@ public class FDBMan {
                 sSQLite_Statement += ",";
             }
         }
-        sSQLite_Statement += " WHERE " + sTmpDBTable + "." + sIndex + " = " + siIndexItem;
+        sSQLite_Statement += " WHERE " + sIndex + "=?";
         /*   if (DBParameters != null) {
             mlIterador = DBParameters.listIterator();
             while (mlIterador.hasNext()) {
@@ -3080,14 +3080,13 @@ public class FDBMan {
                 stsSQL_Statement.setString(iindex, Elemento.getsValue());
                 iindex++;
             }
-
+            stsSQL_Statement.setInt(iindex, Integer.parseInt(siIndexItem));
         } catch (SQLException ex) { // ignore }
             ShowSQLExceptionError(ex, " Error al insertar datos en la base de datos desde el panel:" + sTmpDBTable);
-        } 
+        }
 
         try {
-            int iRes = stsSQL_Statement.executeUpdate();
-
+            stsSQL_Statement.executeUpdate();
         } catch (SQLException ex) { // ignore }
             ShowSQLExceptionError(ex, " Error al insertar datos en la base de datos desde el panel:" + sTmpDBTable);
         }

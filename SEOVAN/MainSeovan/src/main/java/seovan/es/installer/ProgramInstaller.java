@@ -5,7 +5,6 @@
 package seovan.es.installer;
 
 import java.awt.GraphicsEnvironment;
-import org.openide.modules.OnStart;
 
 import beleris.es.finaldbmanager.FDBMan;
 import static beleris.es.finaldbmanager.FDBMan.DB_MYSQL_Selected;
@@ -27,8 +26,7 @@ import static org.openide.windows.WindowManager.getDefault;
 import seovan.es.panels.DialogOptionsPanel;
 import static seovan.es.programconfig.PConfigManager.PConfig;
 
-@OnStart
-public class ProgramInstaller implements Runnable {
+public class ProgramInstaller {
 
     private static final long serialVersionUID = 1978356352L;
 
@@ -42,8 +40,8 @@ public class ProgramInstaller implements Runnable {
     FDBMan DBMSEP = null;
     FDBMan DBMSAP = null;
 
-    @Override
-    public void run() {
+    public ProgramInstaller() {
+
         // Salvaguarda: Evita la ejecución si se levanta en un servidor de compilación sin interfaz
         if (GraphicsEnvironment.isHeadless()) {
             ShowInfo("Entorno sin gráficos detectado (Build/Test). Saltando inicialización.");
@@ -485,7 +483,7 @@ institutiionalandcientificresources REAL NOT NULL DEFAULT '5.0',
 accesibilityandusability REAL NOT NULL DEFAULT '5.0'
 );""";
         DBMSEP.ExecuteQueryTableDBWithOptions(CreateTablesEvalStat);
-         SQLOptions = "PRAGMA foreign_keys = ON;";
+        SQLOptions = "PRAGMA foreign_keys = ON;";
         DBMSEP.ExecuteQueryTableDBWithOptions(SQLOptions);
     }
 
@@ -1024,34 +1022,32 @@ accesibilityandusability REAL NOT NULL DEFAULT '5.0'
     }
 
     private void DUserEnterConfig() {
-        SwingUtilities.invokeLater(() -> {
-            //FHelpPresenter DHelp = new FHelpPresenter("Registro de control de Seguridad", "help/NewGeneralDataIntroPanels-PSRC.html");
-            DialogOptionsPanel OptionsDLG = new DialogOptionsPanel();
-            DialogDescriptor dd = new DialogDescriptor(OptionsDLG, "Título del diálogo");
-            Dialog dlg = DialogDisplayer.getDefault().createDialog(dd);
-            dlg.setAlwaysOnTop(true);
-            dlg.setVisible(true);
-            if (dd.getValue() == DialogDescriptor.OK_OPTION) {
-                PConfig.setDatabaseManagerinUse(OptionsDLG.getDatabasemanager());
-                // TODO add your handling code here:
-                if (OptionsDLG.getjRBMySQLsel().isSelected() == true) {
-                    OptionsDLG.setDatabasemanager(FDBMan.DB_MYSQL_Selected);
-                }
-                if (OptionsDLG.getjRBSQLLiteSel().isSelected() == true) {
-                    OptionsDLG.setDatabasemanager(FDBMan.DB_SQLite_Selected);
-                }
-                if (OptionsDLG.getjRBPostSQL().isSelected() == true) {
-                    OptionsDLG.setDatabasemanager(FDBMan.DB_PostgreSQL_Selected);
-                }
-                if ((OptionsDLG.getJTFUserDB().getText() == null ? PConfig.getConfUserDB() != null : !OptionsDLG.getJTFUserDB().getText().equals(PConfig.getConfUserDB())) || (Arrays.toString(OptionsDLG.getJTFDBPass().getPassword()) == null ? PConfig.getConfPassDB() != null : !Arrays.toString(OptionsDLG.getJTFDBPass().getPassword()).equals(PConfig.getConfPassDB()))) {
-                    String dbUser = OptionsDLG.getJTFUserDB().getText();
-                    PConfig.setConfUserDB(dbUser);
-                    String dbPass = Arrays.toString(OptionsDLG.getJTFDBPass().getPassword());
-                    PConfig.setConfPassDB(dbPass);
-                } // Acción al aceptar
+
+        //FHelpPresenter DHelp = new FHelpPresenter("Registro de control de Seguridad", "help/NewGeneralDataIntroPanels-PSRC.html");
+        DialogOptionsPanel OptionsDLG = new DialogOptionsPanel();
+        DialogDescriptor dd = new DialogDescriptor(OptionsDLG, "Título del diálogo");
+        Dialog dlg = DialogDisplayer.getDefault().createDialog(dd);
+        dlg.setAlwaysOnTop(true);
+        dlg.setVisible(true);
+        if (dd.getValue() == DialogDescriptor.OK_OPTION) {
+            PConfig.setDatabaseManagerinUse(OptionsDLG.getDatabasemanager());
+            // TODO add your handling code here:
+            if (OptionsDLG.getjRBMySQLsel().isSelected() == true) {
+                OptionsDLG.setDatabasemanager(FDBMan.DB_MYSQL_Selected);
             }
+            if (OptionsDLG.getjRBSQLLiteSel().isSelected() == true) {
+                OptionsDLG.setDatabasemanager(FDBMan.DB_SQLite_Selected);
+            }
+            if (OptionsDLG.getjRBPostSQL().isSelected() == true) {
+                OptionsDLG.setDatabasemanager(FDBMan.DB_PostgreSQL_Selected);
+            }
+            if ((OptionsDLG.getJTFUserDB().getText() == null ? PConfig.getConfUserDB() != null : !OptionsDLG.getJTFUserDB().getText().equals(PConfig.getConfUserDB())) || (Arrays.toString(OptionsDLG.getJTFDBPass().getPassword()) == null ? PConfig.getConfPassDB() != null : !Arrays.toString(OptionsDLG.getJTFDBPass().getPassword()).equals(PConfig.getConfPassDB()))) {
+                String dbUser = OptionsDLG.getJTFUserDB().getText();
+                PConfig.setConfUserDB(dbUser);
+                String dbPass = Arrays.toString(OptionsDLG.getJTFDBPass().getPassword());
+                PConfig.setConfPassDB(dbPass);
+            } // Acción al aceptar
         }
-        );
 
         Set<TopComponent> openTopComponents = getDefault().getRegistry().getOpened();
         PrincipalWindowTopComponent ptc = null;
@@ -1064,6 +1060,7 @@ accesibilityandusability REAL NOT NULL DEFAULT '5.0'
 
             }
         }
+
     }
 
     private void ExitandClose() {

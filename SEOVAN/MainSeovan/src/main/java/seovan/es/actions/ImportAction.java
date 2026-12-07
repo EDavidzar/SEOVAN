@@ -15,6 +15,7 @@ import org.openide.util.NbBundle.Messages;
 import org.openide.windows.TopComponent;
 import static org.openide.windows.WindowManager.getDefault;
 import seovan.es.generalmods.PrincipalWindowTopComponent;
+
 /**
  *
  * @author Emilio David Diaus López 2023-2026
@@ -36,6 +37,8 @@ import seovan.es.generalmods.PrincipalWindowTopComponent;
 @Messages("CTL_ImportXMLFiles=Importación")
 public final class ImportAction implements ActionListener {
 
+    java.awt.SecondaryLoop loop = java.awt.Toolkit.getDefaultToolkit().getSystemEventQueue().createSecondaryLoop();
+
     /**
      *
      * @param e
@@ -50,8 +53,19 @@ public final class ImportAction implements ActionListener {
             }
             if (ptc != null) {
                 ptc.SelectandImportDocument();
-                ptc.ImportAnalisysData();
-                ptc.ImportEvalData();
+
+                ptc.ImportAnalisysData(() -> {
+                    loop.exit(); // Libera la espera cuando done() guarda los datos
+                }
+                );
+                loop.enter();
+
+                ptc.ImportEvalData(() -> {
+                    loop.exit(); // Libera la espera cuando done() guarda los datos
+                }
+                );
+                loop.enter();
+
                 ptc.ReloadData();
             }
         }

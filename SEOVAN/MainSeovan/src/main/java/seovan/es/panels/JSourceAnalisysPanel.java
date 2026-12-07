@@ -1336,6 +1336,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
 
         String sElement = String.valueOf(itmpIndexItemSource);
         DBMSAP.SelectManyResults("desidaniespsources.elements_record", "idelements_record", sElement, InParameters, OutParameters);
+
         elements_autorithies = OutParameters.get(0);
         elements_contents = OutParameters.get(1);
         elements_evaluation = OutParameters.get(2);
@@ -1662,107 +1663,117 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         InParameters.add("elements_tipification");
 
         DBMSAP.SelectManyResults("elements_record", "idelements_record", sElement, InParameters, OutParameters);
-        elements_autorithies = OutParameters.get(0);
-        elements_contents = OutParameters.get(1);
-        elements_evaluation = OutParameters.get(2);
-        elements_identification = OutParameters.get(3);
-        elements_sourceapp = OutParameters.get(4);
-        elements_classte = OutParameters.get(5);
-        elements_tipification = OutParameters.get(6);
+        if (!OutParameters.isEmpty()) {
+            elements_autorithies = OutParameters.get(0);
+            elements_contents = OutParameters.get(1);
+            elements_evaluation = OutParameters.get(2);
+            elements_identification = OutParameters.get(3);
+            elements_sourceapp = OutParameters.get(4);
+            elements_classte = OutParameters.get(5);
+            elements_tipification = OutParameters.get(6);
 
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("pricauthor");
-        InParameters.add("otherauthor");
-        DBMSAP.SelectManyResults("authorities", "id_authorities", elements_autorithies, InParameters, OutParameters);
-        getjMainAuthor().setText(OutParameters.get(0));
-        getjOtherAuthor().setText(OutParameters.get(1));
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("pricauthor");
+            InParameters.add("otherauthor");
+            DBMSAP.SelectManyResults("authorities", "id_authorities", elements_autorithies, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getjMainAuthor().setText(OutParameters.get(0));
+                getjOtherAuthor().setText(OutParameters.get(1));
+            }
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("gendescript");
+            InParameters.add("contents");
+            InParameters.add("mainextract");
+            DBMSAP.SelectManyResults("contents", "id_contents", elements_contents, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getjContentGenDescrip().setText(OutParameters.get(0));
+                getjContentsContentsEnum().setText(OutParameters.get(1));
+                getjContentSignifExtract().setText(OutParameters.get(2));
+            }
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("scoreeval");
+            DBMSAP.SelectManyResults("evaluation", "id_evaluation", elements_evaluation, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getjEvalScore().setText(OutParameters.get(0));
+            }
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("dp_title");
+            InParameters.add("dp_subtitleorothertitlepart");
+            InParameters.add("dp_completenameform");
+            InParameters.add("ad_alternateppaltitle");
+            InParameters.add("ad_parrareloralternatetitle");
+            InParameters.add("ad_otheracceptedname");
+            InParameters.add("url_dnsdomain");
+            InParameters.add("url_completeurl");
+            InParameters.add("url_permalink");
+            InParameters.add("sindchann");
+            InParameters.add("pubdate");
+            InParameters.add("actdate");
+            InParameters.add("rigths");
+            InParameters.add("language");
+            DBMSAP.SelectManyResults("identification", "id_identification", elements_identification, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getDpjMainTitle().setText(OutParameters.get(0));
+                getDpjIdentSubtitleorOtherTitlePart().setText(OutParameters.get(1));
+                getDpjMainCompleteName().setText(OutParameters.get(2));
 
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("gendescript");
-        InParameters.add("contents");
-        InParameters.add("mainextract");
-        DBMSAP.SelectManyResults("contents", "id_contents", elements_contents, InParameters, OutParameters);
-        getjContentGenDescrip().setText(OutParameters.get(0));
-        getjContentsContentsEnum().setText(OutParameters.get(1));
-        getjContentSignifExtract().setText(OutParameters.get(2));
+                getOdAlternateTitlePrincipal().setText(OutParameters.get(3));
+                getOdAlternateSubtitleorparalel().setText(OutParameters.get(4));
+                getOdjAnotheracceptedname().setText(OutParameters.get(5));
 
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("scoreeval");
-        DBMSAP.SelectManyResults("evaluation", "id_evaluation", elements_evaluation, InParameters, OutParameters);
-        getjEvalScore().setText(OutParameters.get(0));
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("dp_title");
-        InParameters.add("dp_subtitleorothertitlepart");
-        InParameters.add("dp_completenameform");
-        InParameters.add("ad_alternateppaltitle");
-        InParameters.add("ad_parrareloralternatetitle");
-        InParameters.add("ad_otheracceptedname");
-        InParameters.add("url_dnsdomain");
-        InParameters.add("url_completeurl");
-        InParameters.add("url_permalink");
-        InParameters.add("sindchann");
-        InParameters.add("pubdate");
-        InParameters.add("actdate");
-        InParameters.add("rigths");
-        InParameters.add("language");
-        DBMSAP.SelectManyResults("identification", "id_identification", elements_identification, InParameters, OutParameters);
+                getUrljIdentDNSDomain().setText(OutParameters.get(6));
+                getUrljIdentCompleteUrl().setText(OutParameters.get(7));
+                getUrljIdentPermalinkUrL().setText(OutParameters.get(8));
 
-        getDpjMainTitle().setText(OutParameters.get(0));
-        getDpjIdentSubtitleorOtherTitlePart().setText(OutParameters.get(1));
-        getDpjMainCompleteName().setText(OutParameters.get(2));
+                getjIdentjSyndChannel().setText(OutParameters.get(9));
+                getjIdentPublishDate().setText(OutParameters.get(10));
+                getjIIdentUpdateDate().setText(OutParameters.get(11));
+                getjIdentRigths().setText(OutParameters.get(12));
+                getjIdentSourceLang().setText(OutParameters.get(13));
+            }
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("utilsapplication");
+            DBMSAP.SelectManyResults("sourceapplication", "id_sourceapplication", elements_sourceapp, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getjAppUtil().setText(OutParameters.get(0));
+            }
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("genclass");
+            InParameters.add("specialclas");
+            InParameters.add("descriptors");
+            DBMSAP.SelectManyResults("temclass", "id_temclass", elements_classte, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getjClassTemGenClass().setText(OutParameters.get(0));
+                getjClassTemSpeClass().setText(OutParameters.get(1));
+                getjClassTemDescriptors().setText(OutParameters.get(2));
+            }
+            InParameters.clear();
+            OutParameters.clear();
+            InParameters.add("level");
+            InParameters.add("content");
+            InParameters.add("origin");
+            InParameters.add("access");
+            InParameters.add("geographycover");
+            InParameters.add("tempcover");
+            InParameters.add("formatormedium");
 
-        getOdAlternateTitlePrincipal().setText(OutParameters.get(3));
-        getOdAlternateSubtitleorparalel().setText(OutParameters.get(4));
-        getOdjAnotheracceptedname().setText(OutParameters.get(5));
-
-        getUrljIdentDNSDomain().setText(OutParameters.get(6));
-        getUrljIdentCompleteUrl().setText(OutParameters.get(7));
-        getUrljIdentPermalinkUrL().setText(OutParameters.get(8));
-
-        getjIdentjSyndChannel().setText(OutParameters.get(9));
-        getjIdentPublishDate().setText(OutParameters.get(10));
-        getjIIdentUpdateDate().setText(OutParameters.get(11));
-        getjIdentRigths().setText(OutParameters.get(12));
-        getjIdentSourceLang().setText(OutParameters.get(13));
-
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("utilsapplication");
-        DBMSAP.SelectManyResults("sourceapplication", "id_sourceapplication", elements_sourceapp, InParameters, OutParameters);
-        getjAppUtil().setText(OutParameters.get(0));
-
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("genclass");
-        InParameters.add("specialclas");
-        InParameters.add("descriptors");
-        DBMSAP.SelectManyResults("temclass", "id_temclass", elements_classte, InParameters, OutParameters);
-        getjClassTemGenClass().setText(OutParameters.get(0));
-        getjClassTemSpeClass().setText(OutParameters.get(1));
-        getjClassTemDescriptors().setText(OutParameters.get(2));
-
-        InParameters.clear();
-        OutParameters.clear();
-        InParameters.add("level");
-        InParameters.add("content");
-        InParameters.add("origin");
-        InParameters.add("access");
-        InParameters.add("geographycover");
-        InParameters.add("tempcover");
-        InParameters.add("formatormedium");
-
-        DBMSAP.SelectManyResults("tipification", "id_tipification", elements_tipification, InParameters, OutParameters);
-        getjFromLevelTip().setSelectedIndex(Integer.parseInt(OutParameters.get(0)) - 1);
-        getjFromContentTip().setSelectedIndex(Integer.parseInt(OutParameters.get(1)) - 1);
-        getjFromSourceTip().setSelectedIndex(Integer.parseInt(OutParameters.get(2)) - 1);
-        getjFromAccessTip().setSelectedIndex(Integer.parseInt(OutParameters.get(3)) - 1);
-        getjFromGeoTip().setSelectedIndex(Integer.parseInt(OutParameters.get(4)) - 1);
-        getjTipTempCover().setText(OutParameters.get(5));
-        getjFromFormatorSupport().setSelectedIndex(Integer.parseInt(OutParameters.get(6)) - 1);
+            DBMSAP.SelectManyResults("tipification", "id_tipification", elements_tipification, InParameters, OutParameters);
+            if (!OutParameters.isEmpty()) {
+                getjFromLevelTip().setSelectedIndex(Integer.parseInt(OutParameters.get(0)) - 1);
+                getjFromContentTip().setSelectedIndex(Integer.parseInt(OutParameters.get(1)) - 1);
+                getjFromSourceTip().setSelectedIndex(Integer.parseInt(OutParameters.get(2)) - 1);
+                getjFromAccessTip().setSelectedIndex(Integer.parseInt(OutParameters.get(3)) - 1);
+                getjFromGeoTip().setSelectedIndex(Integer.parseInt(OutParameters.get(4)) - 1);
+                getjTipTempCover().setText(OutParameters.get(5));
+                getjFromFormatorSupport().setSelectedIndex(Integer.parseInt(OutParameters.get(6)) - 1);
+            }
+        }
     }
 
     /**
@@ -2396,9 +2407,10 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
     public void LoadDBDatatoPanel(int itmpIndexItemSource) {
 
         //String sElement = String.valueOf(itmpIndexItemSource);
-        LoadAnalisisData(itmpIndexItemSource);
-        // LoadEvaluationData(itmpIndexItemSource);
-
+        if (itmpIndexItemSource != 0) {
+            LoadAnalisisData(itmpIndexItemSource);
+            // LoadEvaluationData(itmpIndexItemSource);
+        }
     }
 
     /**

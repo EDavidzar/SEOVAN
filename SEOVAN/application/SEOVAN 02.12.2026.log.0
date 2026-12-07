@@ -1,0 +1,220 @@
+dic 02, 2026 6:51:40 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 02, 2026 6:52:21 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (near "?": syntax error). Estado null
+dic 02, 2026 6:53:47 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 02, 2026 6:54:01 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.NumberFormatException: For input string: "id_authorities"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at beleris.es.finaldbmanager.FDBMan.SQLite_UpdateDatainDB(FDBMan.java:3083)
+	at beleris.es.finaldbmanager.FDBMan.UpdateDatainDB(FDBMan.java:2905)
+	at seovan.es.panels.JSourceAnalisysPanel.UpdateAnalysisDataItem(JSourceAnalisysPanel.java:1523)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.jBUpdateRegActionPerformed(PrincipalWindowTopComponent.java:485)
+	at seovan.es.generalmods.PrincipalWindowTopComponent$5.actionPerformed(PrincipalWindowTopComponent.java:310)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:299)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 02, 2026 6:54:05 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.NumberFormatException: For input string: "id_authorities"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at beleris.es.finaldbmanager.FDBMan.SQLite_UpdateDatainDB(FDBMan.java:3083)
+	at beleris.es.finaldbmanager.FDBMan.UpdateDatainDB(FDBMan.java:2905)
+	at seovan.es.panels.JSourceAnalisysPanel.UpdateAnalysisDataItem(JSourceAnalisysPanel.java:1523)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.jBUpdateRegActionPerformed(PrincipalWindowTopComponent.java:485)
+	at seovan.es.generalmods.PrincipalWindowTopComponent$5.actionPerformed(PrincipalWindowTopComponent.java:310)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:299)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 02, 2026 7:00:33 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 02, 2026 7:00:43 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Datos actualizados correctamente.
+dic 02, 2026 7:00:44 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Datos actualizados correctamente.
+dic 02, 2026 7:01:29 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Datos actualizados correctamente.
+dic 02, 2026 7:01:30 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Datos actualizados correctamente.
+dic 02, 2026 7:01:47 P. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 02, 2026 7:08:39 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:08:52 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:08:52 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:08:52 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:09:03 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:09:05 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:09:05 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:09:06 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:09:53 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:10:00 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:10:00 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:10:01 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:10:16 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:10:17 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:10:17 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:10:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:12:38 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:12:42 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:12:42 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:12:42 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:12:46 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:12:47 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:12:47 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:12:48 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:15:00 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:15:02 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:15:02 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:15:03 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:15:07 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:15:08 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:15:08 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:15:09 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:17:29 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:17:31 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:17:31 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:17:32 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:17:35 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 7:17:36 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 7:17:36 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 7:17:37 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 8:10:49 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 02, 2026 8:10:53 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cargar datos de la tabla:SELECT * FROM list_sourcelevel;.[SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel)
+dic 02, 2026 8:10:53 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: Error de base de datos:. Estado  Error al cerrar la conexión de MySQL:
+dic 02, 2026 8:10:54 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowDError
+ADVERTENCIA:  Error al cerrar la conexión de MySQL:. Error al cerrar la conexión de MySQL:
+dic 02, 2026 8:12:19 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 02, 2026 8:12:24 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 02, 2026 8:12:34 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 02, 2026 8:13:32 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 02, 2026 8:13:32 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 02, 2026 8:13:32 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 02, 2026 8:13:32 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 02, 2026 8:13:32 P. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null

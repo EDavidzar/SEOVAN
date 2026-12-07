@@ -9,7 +9,6 @@ import static beleris.es.finalinformationmanager.MainErrorManager.ShowDError;
 import static beleris.es.finalinformationmanager.MainErrorManager.ShowDInfo;
 import beleris.es.finalprimaryclasses.CLAllObjectList;
 import beleris.es.finalprimaryclasses.CL_DBCV;
-import java.util.ListIterator;
 import org.w3c.dom.Document;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
@@ -42,7 +41,9 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         if (TotalRecords == 0 || DBMSAP.isbError() || DBMSAP.getIerrCode() == FDBMan.NoRecords_ErrorCode) {
             TotalRecords = 1;
         } else {
-            LoadEvaluationData(tmpiIndexItemSource);
+            if (tmpiIndexItemSource != 0) {
+                LoadEvaluationData(tmpiIndexItemSource);
+            }
         }
 
     }
@@ -1880,19 +1881,21 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         InParameters.add("publicationdate");
         InParameters.add("updated");
         DBMSEP.SelectManyResults("actuality", "id_actuality", sElement, InParameters, OutParameters);
-        jEvalActualPublicDateVAlue.setText(OutParameters.get(0));
-        jEvalActualUpdateVCalue.setText(OutParameters.get(1));
-
+        if (!OutParameters.isEmpty()) {
+            jEvalActualPublicDateVAlue.setText(OutParameters.get(0));
+            jEvalActualUpdateVCalue.setText(OutParameters.get(1));
+        }
         InParameters.clear();
         OutParameters.clear();
         InParameters.add("recognisedauthor");
         InParameters.add("authorsaffiliation");
         InParameters.add("author");
         DBMSEP.SelectManyResults("authority", "id_authority", sElement, InParameters, OutParameters);
-        jEvalAutAuthor.setText(OutParameters.get(0));
-        jEvalAutRecAuthor.setText(OutParameters.get(1));
-        jEvalFilAutAuthor.setText(OutParameters.get(2));
-
+        if (!OutParameters.isEmpty()) {
+            jEvalAutAuthor.setText(OutParameters.get(0));
+            jEvalAutRecAuthor.setText(OutParameters.get(1));
+            jEvalFilAutAuthor.setText(OutParameters.get(2));
+        }
         InParameters.clear();
         OutParameters.clear();
         InParameters.add("noncommercial");
@@ -1900,49 +1903,54 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         InParameters.add("withsesg");
         InParameters.add("validatedinfo");
         DBMSEP.SelectManyResults("objetivity", "id_objetivity", sElement, InParameters, OutParameters);
-        jEvaObjlNoComm.setText(OutParameters.get(0));
-        jEvalObjClarityandPrecision.setText(OutParameters.get(1));
-        jEvalObjNotSesg.setText(OutParameters.get(2));
-        jEvalObjValInfo.setText(OutParameters.get(3));
-
+        if (!OutParameters.isEmpty()) {
+            jEvaObjlNoComm.setText(OutParameters.get(0));
+            jEvalObjClarityandPrecision.setText(OutParameters.get(1));
+            jEvalObjNotSesg.setText(OutParameters.get(2));
+            jEvalObjValInfo.setText(OutParameters.get(3));
+        }
         InParameters.clear();
         OutParameters.clear();
         InParameters.add("publisher");
         InParameters.add("publications_quality");
 
         DBMSEP.SelectManyResults("publication", "id_publication", sElement, InParameters, OutParameters);
-        jEvalPubRecEditor.setText(OutParameters.get(0));
-        jEvalPubPubQuality.setText(OutParameters.get(1));
-
+        if (!OutParameters.isEmpty()) {
+            jEvalPubRecEditor.setText(OutParameters.get(0));
+            jEvalPubPubQuality.setText(OutParameters.get(1));
+        }
         InParameters.clear();
         OutParameters.clear();
         InParameters.add("orginfo");
         InParameters.add("tablesgraphics");
         InParameters.add("indexandrankings");
         DBMSEP.SelectManyResults("quality", "id_quality", sElement, InParameters, OutParameters);
-        jEvalQualOrgInfoValue.setText(OutParameters.get(0));
-        jEvalQualityGraphValue.setText(OutParameters.get(1));
-        jIEvalQiualIndexEvalValue.setText(OutParameters.get(2));
-
+        if (!OutParameters.isEmpty()) {
+            jEvalQualOrgInfoValue.setText(OutParameters.get(0));
+            jEvalQualityGraphValue.setText(OutParameters.get(1));
+            jIEvalQiualIndexEvalValue.setText(OutParameters.get(2));
+        }
         InParameters.clear();
         OutParameters.clear();
         InParameters.add("academic");
         InParameters.add("typeaware");
         InParameters.add("newandaddedvalue");
         DBMSEP.SelectManyResults("relevance", "id_relevance", sElement, InParameters, OutParameters);
-        jEvalRelAcdemSourceValue.setText(OutParameters.get(0));
-        jEvalTipifcationValue.setText(OutParameters.get(1));
-        jEvalValueAddedValue.setText(OutParameters.get(2));
-
+        if (!OutParameters.isEmpty()) {
+            jEvalRelAcdemSourceValue.setText(OutParameters.get(0));
+            jEvalTipifcationValue.setText(OutParameters.get(1));
+            jEvalValueAddedValue.setText(OutParameters.get(2));
+        }
         InParameters.clear();
         OutParameters.clear();
         InParameters.add("institutiionalandcientificresources");
         InParameters.add("accesibilityandusability");
 
         DBMSEP.SelectManyResults("theweb", "id_theweb", sElement, InParameters, OutParameters);
-        jEvalWebDominionValue.setText(OutParameters.get(0));
-        jEvalWebAccessUpdateValue.setText(OutParameters.get(1));
-
+        if (!OutParameters.isEmpty()) {
+            jEvalWebDominionValue.setText(OutParameters.get(0));
+            jEvalWebAccessUpdateValue.setText(OutParameters.get(1));
+        }
     }
 
     /**
@@ -1966,7 +1974,7 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
                 tmnpDBParameters.get(i).setsValue("0.0");
             }
         }
-        result=tmnpDBParameters;
+        result = tmnpDBParameters;
         return result;
     }
 
@@ -1987,8 +1995,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.add(new CL_DBCV("recognisedauthor", jEvalAutRecAuthor.getText()));
         DBParameters.add(new CL_DBCV("authorsaffiliation", jEvalFilAutAuthor.getText()));
         DBParameters.add(new CL_DBCV("author", jEvalAutAuthor.getText()));
-    //    DBParameters.add(new CL_DBCV("id_authority", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //    DBParameters.add(new CL_DBCV("id_authority", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("authority", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "authority");
@@ -1996,8 +2004,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.clear();
         DBParameters.add(new CL_DBCV("publisher", jEvalPubRecEditor.getText()));
         DBParameters.add(new CL_DBCV("publications_quality", jEvalPubPubQuality.getText()));
-    //    DBParameters.add(new CL_DBCV("id_publication", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //    DBParameters.add(new CL_DBCV("id_publication", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("publication", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "publication");
@@ -2007,8 +2015,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.add(new CL_DBCV("clarityadsprecision", jEvalObjClarityandPrecision.getText()));
         DBParameters.add(new CL_DBCV("withsesg", jEvalObjNotSesg.getText()));
         DBParameters.add(new CL_DBCV("validatedinfo", jEvalObjValInfo.getText()));
-   //     DBParameters.add(new CL_DBCV("id_objetivity", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //     DBParameters.add(new CL_DBCV("id_objetivity", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("objetivity", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : )" + "objetivity");
@@ -2017,8 +2025,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.add(new CL_DBCV("orginfo", jEvalQualOrgInfoValue.getText()));
         DBParameters.add(new CL_DBCV("tablesgraphics", jEvalQualityGraphValue.getText()));
         DBParameters.add(new CL_DBCV("indexandrankings", jIEvalQiualIndexEvalValue.getText()));
-     //   DBParameters.add(new CL_DBCV("id_quality", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //   DBParameters.add(new CL_DBCV("id_quality", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("quality", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "quality");
@@ -2027,8 +2035,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.add(new CL_DBCV("academic", jEvalRelAcdemSourceValue.getText()));
         DBParameters.add(new CL_DBCV("typeaware", jEvalTipifcationValue.getText()));
         DBParameters.add(new CL_DBCV("newandaddedvalue", jEvalValueAddedValue.getText()));
-     //   DBParameters.add(new CL_DBCV("id_relevance", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //   DBParameters.add(new CL_DBCV("id_relevance", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("relevance", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla: " + "relevance");
@@ -2036,8 +2044,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.clear();
         DBParameters.add(new CL_DBCV("institutiionalandcientificresources", jEvalRelAcdemSourceValue.getText()));
         DBParameters.add(new CL_DBCV("accesibilityandusability", jEvalWebDominionValue.getText()));
-     //   DBParameters.add(new CL_DBCV("id_theweb", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //   DBParameters.add(new CL_DBCV("id_theweb", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("theweb", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "theweb");
@@ -2045,8 +2053,8 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.clear();
         DBParameters.add(new CL_DBCV("publicationdate", jEvalActualPublicDateVAlue.getText()));
         DBParameters.add(new CL_DBCV("updated", jEvalActualUpdateVCalue.getText()));
-     //   DBParameters.add(new CL_DBCV("id_actuality", sElement));
-        DBParameters=ChangeDBParametersEmpty(DBParameters);
+        //   DBParameters.add(new CL_DBCV("id_actuality", sElement));
+        DBParameters = ChangeDBParametersEmpty(DBParameters);
         DBMSEP.InsertDatainDB("actuality", DBParameters);
         if (DBMSEP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "actuality");
@@ -2069,7 +2077,7 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
         DBParameters.add(new CL_DBCV("recognisedauthor", jEvalAutRecAuthor.getText()));
         DBParameters.add(new CL_DBCV("authorsaffiliation", jEvalFilAutAuthor.getText()));
         DBParameters.add(new CL_DBCV("author", jEvalAutAuthor.getText()));
-     //   DBParameters.add(new CL_DBCV("id_authority", String.valueOf(IndexItemSource)));
+        //   DBParameters.add(new CL_DBCV("id_authority", String.valueOf(IndexItemSource)));
         DBMSEP.UpdateDatainDB("authority", DBParameters, "id_authority", sElement);
         if (DBMSEP.isbError()) {
             ShowDError("Error al actualizar datos en la tabla : " + "authority");

@@ -13,6 +13,8 @@ import static beleris.es.finalinformationmanager.MainErrorManager.ShowDError;
 import static beleris.es.finalinformationmanager.MainErrorManager.ShowDInfo;
 import static beleris.es.finalinformationmanager.MainErrorManager.mconfyes;
 import beleris.es.finalutils.FileManagerGenerator;
+import beleris.es.finalbackgroundmanager.ProcessManagerService;
+import beleris.es.finalbackgroundmanager.ProgressProcessListener;
 import java.awt.Dimension;
 import java.awt.Frame;
 import static java.awt.Frame.MAXIMIZED_BOTH;
@@ -21,9 +23,11 @@ import java.io.IOException;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
+import java.util.List;
 import javax.swing.JFileChooser;
 import static javax.swing.JFileChooser.OPEN_DIALOG;
 import static javax.swing.JFileChooser.SAVE_DIALOG;
+import javax.swing.SwingWorker;
 import javax.swing.UIManager;
 import org.apache.commons.io.FileUtils;
 import org.netbeans.api.settings.ConvertAsProperties;
@@ -32,11 +36,13 @@ import org.openide.awt.ActionID;
 import org.openide.awt.ActionReference;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle.Messages;
+import org.openide.util.RequestProcessor;
 import org.openide.windows.TopComponent;
 import org.openide.windows.WindowManager;
 import org.w3c.dom.Document;
 import seovan.es.dialogs.SearchingDlg;
 import seovan.es.importation.XMLDataImport;
+import seovan.es.installer.ProgramInstaller;
 import seovan.es.panels.JSourceAnalisysPanel;
 import seovan.es.panels.JSourceEvaluationPanel;
 import seovan.es.programconfig.PConfigManager;
@@ -72,7 +78,7 @@ import static seovan.es.programconfig.PConfigManager.PConfig;
  *
  * @author Emilio David Diaus López 2023-2026
  */
-public final class PrincipalWindowTopComponent extends TopComponent {
+public final class PrincipalWindowTopComponent extends TopComponent implements ProgressProcessListener {
 
     private final FDBMan DBMSAP;
     private static final long serialVersionUID = 1630L;
@@ -96,7 +102,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         if (PConfig == null) {
             PConfig = new PConfigManager();
         }
-
+        ProgramInstaller Instalador = new ProgramInstaller();
         PConfig.setDatabaseManagerinUse(FDBMan.DB_SQLite_Selected);
         setDBToUse(FDBMan.DB_SQLite_Selected);
         /*   if (!PConfig.ProgramConfigured()) {
@@ -179,6 +185,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         jBExit = new javax.swing.JButton();
         InnerScrollPanel = new javax.swing.JScrollPane();
         jInnerSurfacePanel = new javax.swing.JPanel();
+        JProgress = new javax.swing.JProgressBar();
 
         setBackground(java.awt.Color.lightGray);
         setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 4, true));
@@ -446,6 +453,18 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         gridBagConstraints.insets = new java.awt.Insets(5, 5, 5, 5);
         add(jSurfacePanel, gridBagConstraints);
 
+        JProgress.setFont(new java.awt.Font("Noto Sans", 1, 14)); // NOI18N
+        JProgress.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
+        JProgress.setMaximumSize(new java.awt.Dimension(1535, 45));
+        JProgress.setMinimumSize(new java.awt.Dimension(1535, 45));
+        JProgress.setPreferredSize(new java.awt.Dimension(1535, 45));
+        JProgress.setString(org.openide.util.NbBundle.getMessage(PrincipalWindowTopComponent.class, "PrincipalWindowTopComponent.JProgress.string")); // NOI18N
+        JProgress.setStringPainted(true);
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 0;
+        gridBagConstraints.gridy = 2;
+        add(JProgress, gridBagConstraints);
+
         getAccessibleContext().setAccessibleName(org.openide.util.NbBundle.getMessage(PrincipalWindowTopComponent.class, "PrincipalWindowTopComponent.AccessibleContext.accessibleName")); // NOI18N
         getAccessibleContext().setAccessibleDescription(org.openide.util.NbBundle.getMessage(PrincipalWindowTopComponent.class, "PrincipalWindowTopComponent.AccessibleContext.accessibleDescription")); // NOI18N
         getAccessibleContext().setAccessibleParent(this);
@@ -475,14 +494,14 @@ public final class PrincipalWindowTopComponent extends TopComponent {
     }//GEN-LAST:event_jEvalButtonActionPerformed
 
     private void jBCreateRegActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBCreateRegActionPerformed
-        // TODO add your handling code here:
-        JSAP.CreateAnalysisDataItem(IndexItemSource + 1);
-        JSEP.CreateEvaluationDataItem(IndexItemSource + 1);
-        IndexItemSource++;
+        IndexDataTotal = getIndexDataTotal();
+        JSAP.CreateAnalysisDataItem(IndexDataTotal + 1);
+        JSEP.CreateEvaluationDataItem(IndexDataTotal + 1);
+        IndexDataTotal++;
+        IndexItemSource = IndexDataTotal;
     }//GEN-LAST:event_jBCreateRegActionPerformed
 
     private void jBUpdateRegActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBUpdateRegActionPerformed
-
         JSAP.UpdateAnalysisDataItem(IndexItemSource);
         JSEP.UpdateEvaluationDataItem(IndexItemSource);
     }//GEN-LAST:event_jBUpdateRegActionPerformed
@@ -505,7 +524,9 @@ public final class PrincipalWindowTopComponent extends TopComponent {
 
     private void jPreviousRegActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jPreviousRegActionPerformed
         //DBMSAP.goPrevious();
-        IndexItemSource--;
+        if (IndexItemSource > 0) {
+            IndexItemSource--;
+        }
         ShowDataItem(IndexItemSource);
     }//GEN-LAST:event_jPreviousRegActionPerformed
 
@@ -531,6 +552,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JScrollPane InnerScrollPanel;
     private javax.swing.JPanel JActionButtonsPanel;
+    private javax.swing.JProgressBar JProgress;
     private javax.swing.JTextField ShowAnalReg;
     private javax.swing.JButton jAnalButton;
     private javax.swing.JButton jBAnalDeleteReg;
@@ -555,8 +577,8 @@ public final class PrincipalWindowTopComponent extends TopComponent {
     int IndexItemSource = 1;
     private int IndexDataTotal = 1;
     private int DBToUse = 1;
-    int XMLItemstoImport = 0;
     boolean showanal = true;
+    private static final RequestProcessor RP = new RequestProcessor(PrincipalWindowTopComponent.class);
 
     private XMLDataImport XMLDI = null;
     String XMLTemplate = "";
@@ -575,7 +597,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
      */
     @Override
     public void componentOpened() {
-
+        ProcessManagerService.getDefault().addProgressListener(this);
         LoggingManagerGenerator.getGlobalLogger().info(sTheTitle);
         DBToUse = PConfig.getDatabaseManagerinUse();
         ShowDataItem(IndexItemSource);
@@ -612,43 +634,110 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         FileManagerGenerator FMG = new FileManagerGenerator();
 
         if (FMG.FileExists(ImportDocumentPath)) {
-
-            XMLDI = new XMLDataImport(ImportDocumentPath);
+            setXMLDI(new XMLDataImport(ImportDocumentPath));
 
         } else {
             ShowDError(" No puedo acceder al fichero, error al cargar fichero XML");
         }
+
     }
 
     /**
      *
      */
-    public void ImportAnalisysData() {
-        /* setIndexDataTotal(getRecordsCount());
-        if (getIndexDataTotal() == 0 && DBMSAP.isbError() && DBMSAP.getIerrCode() == FDBMan.NoRecords_ErrorCode) {
-            setIndexDataTotal(1);
-        }*/
-        for (int i = 0; i < XMLDI.getListofElements().size(); i++) {
-            Document tmpDoc = XMLDI.getListofElements().get(i);
-            if (tmpDoc != null) {
-                JSAP.ImportAnalisysPanelData(XMLDI, tmpDoc, i + IndexItemSource, getDBSystemToUse());
+    public void ImportAnalisysData(Runnable onExit) {
+        int listsize = getXMLDI().getListofElements().size();
+        getJProgress().setMinimum(0);
+        getJProgress().setMaximum(listsize - 1);
+        getJProgress().setValue(0);
+        getJProgress().setStringPainted(true);
+        getJProgress().setString(" Importando elementos de análisis en la base de datos");
+        SwingWorker<Void, Integer> XMLAnalDBImporter = new SwingWorker<Void, Integer>() {
+
+            @Override
+            protected Void doInBackground() throws Exception {
+
+                for (int i = 0; i < listsize; i++) {
+                    Document tmpDoc = getXMLDI().getListofElements().get(i);
+                    if (tmpDoc != null) {
+                        JSAP.ImportAnalisysPanelData(getXMLDI(), tmpDoc, i + IndexItemSource, getDBSystemToUse());
+                    }
+                    publish(i + 1);
+                }
+                // Enviamos el número actual (i + 1) al método process() para pintar la barra
+
+                return null;
             }
-        }
+
+            @Override
+            protected void process(List<Integer> chunks) {
+                // ESTE MÉTODO SE EJECUTA EN EL HILO VISUAL (Actualiza la barra en tiempo real)
+                int actual = chunks.get(chunks.size() - 1);
+                getJProgress().setValue(actual);
+                getJProgress().setString(" Importando elementos de análisis en la base de datos");
+
+            }
+
+            @Override
+            protected void done() {
+                // SE EJECUTA AL TERMINAR TODO EL BUCLE
+                getJProgress().setString("¡Importación completada!");
+                // Aquí vuelves a mostrar tu tabla o recargas los registros en el panel
+                if (onExit != null) {
+                    onExit.run();
+                }
+            }
+        };
+        ProcessManagerService.getDefault().enqueue("Importando elementos alalisis XML en DB", listsize, XMLAnalDBImporter);
+    }
+
+    public void ImportEvalData(Runnable onExit) {
+        int listsize = getXMLDI().getListofElements().size();
+        getJProgress().setMinimum(0);
+        getJProgress().setMaximum(listsize - 1);
+        getJProgress().setString(" Importando elementos de evaluación en la base de datos");
+        SwingWorker<Void, Integer> XMLEvalDBImporter = new SwingWorker<Void, Integer>() {
+
+            @Override
+            protected Void doInBackground() throws Exception {
+
+                for (int i = 0; i < listsize; i++) {
+                    Document tmpDoc = getXMLDI().getListofElements().get(i);
+                    if (tmpDoc != null) {
+                        JSEP.ImportEvalPanelData(getXMLDI(), tmpDoc, i + IndexItemSource, getDBSystemToUse());
+                        publish(i + 1);
+                    }
+                }
+                // Enviamos el número actual (i + 1) al método process() para pintar la barra
+
+                return null;
+            }
+
+            @Override
+            protected void process(List<Integer> chunks) {
+                // ESTE MÉTODO SE EJECUTA EN EL HILO VISUAL (Actualiza la barra en tiempo real)
+                int actual = chunks.get(chunks.size() - 1);
+                getJProgress().setString(" Importando elementos de evaluación en la base de datos");
+                getJProgress().setValue(actual);
+
+            }
+
+            @Override
+            protected void done() {
+                // SE EJECUTA AL TERMINAR TODO EL BUCLE
+                getJProgress().setString("¡Importación completada!");
+                // Aquí vuelves a mostrar tu tabla o recargas los registros en el panel
+                if (onExit != null) {
+                    onExit.run();
+                }
+            }
+        };
+        ProcessManagerService.getDefault().enqueue("Importando elementos evaluacion XML en DB", listsize, XMLEvalDBImporter);
     }
 
     /**
      *
      */
-    public void ImportEvalData() {
-
-        for (int i = 0; i < XMLDI.getListofElements().size(); i++) {
-            Document tmpDoc = XMLDI.getListofElements().get(i);
-            if (tmpDoc != null) {
-                JSEP.ImportEvalPanelData(XMLDI, tmpDoc, i + IndexItemSource, getDBSystemToUse());
-            }
-        }
-    }
-
     /**
      *
      */
@@ -664,12 +753,14 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         getjInnerSurfacePanel().add(JSEP);
         getjInnerSurfacePanel().repaint();
         showanal = false;
+
     }
 
     /**
      *
      */
     public void SelectAnalisysPanel() {
+
         getjInnerSurfacePanel().removeAll();
         //JScrollPane JSP = new JScrollPane(JSAP);
         //JSP.setBounds(1, 1, 1500, 2500);
@@ -730,6 +821,7 @@ public final class PrincipalWindowTopComponent extends TopComponent {
      */
     @Override
     public void componentClosed() {
+        ProcessManagerService.getDefault().removeProgressListener(this);
         ExitProgram();
 
     }
@@ -752,10 +844,12 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         //   RegStr = String.format(" Registro %d / %d ", itmpIndexItemSource, IndexDataTotal);
         //  ShowAnalReg.setText(RegStr);
         //   ShowAnalReg.repaint();
-        if (showanal) {
-            JSAP.LoadAnalisisData(itmpIndexItemSource);
-        } else{
-            JSEP.LoadEvaluationData(itmpIndexItemSource);
+        if (itmpIndexItemSource != 0) {
+            if (showanal) {
+                JSAP.LoadAnalisisData(itmpIndexItemSource);
+            } else {
+                JSEP.LoadEvaluationData(itmpIndexItemSource);
+            }
         }
     }
 
@@ -938,4 +1032,58 @@ public final class PrincipalWindowTopComponent extends TopComponent {
         this.IndexDataTotal = IndexDataTotal;
     }
 
+    /**
+     * @return the JProgress
+     */
+    public javax.swing.JProgressBar getJProgress() {
+        return JProgress;
+    }
+
+    /**
+     * @param JProgress the JProgress to set
+     */
+    public void setJProgress(javax.swing.JProgressBar JProgress) {
+        this.JProgress = JProgress;
+    }
+
+    /**
+     * @return the XMLDI
+     */
+    public XMLDataImport getXMLDI() {
+        return XMLDI;
+    }
+
+    /**
+     * @param XMLDI the XMLDI to set
+     */
+    public void setXMLDI(XMLDataImport XMLDI) {
+        this.XMLDI = XMLDI;
+    }
+
+    @Override
+    public void onStartupTask(String tituloTarea, int maximo) {
+        JProgress.setMinimum(0);
+        JProgress.setMaximum(maximo);
+        JProgress.setValue(0);
+        JProgress.setStringPainted(true);
+        JProgress.setString(tituloTarea + "...");
+        // Aquí cambias el CardLayout para mostrar el panel de carga
+    }
+
+    @Override
+    public void onProgress(int valorActual, String mensajeDetalle) {
+        JProgress.setValue(valorActual);
+        JProgress.setString(mensajeDetalle);
+    }
+
+    @Override
+    public void onEndTask(String mensajeFinal) {
+        JProgress.setString(mensajeFinal);
+        // Aquí restauras el CardLayout con los nuevos registros
+    }
+
+    @Override
+    public void onErrorTask(Throwable error) {
+        JProgress.setString("Error: " + error.getMessage());
+    }
 }

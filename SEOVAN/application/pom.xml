@@ -50,7 +50,7 @@
         </dependency>
         -->
         <dependency>
-            <groupId>seovan2026.es</groupId>
+            <groupId>seovan.es</groupId>
             <artifactId>MainSeovan</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
@@ -77,6 +77,11 @@
         <dependency>
             <groupId>beleris.es</groupId>
             <artifactId>FinalUtils</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>beleris.es</groupId>
+            <artifactId>FinalBackgroundManager</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
     </dependencies>

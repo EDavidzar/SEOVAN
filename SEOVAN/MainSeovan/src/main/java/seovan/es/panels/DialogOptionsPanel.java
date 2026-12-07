@@ -36,6 +36,11 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
                 jRBMySQLsel.setSelected(false);
                 jRBSQLLiteSel.setSelected(false);
             }
+            default: {
+                jRBSQLLiteSel.setSelected(true);
+                jRBMySQLsel.setSelected(false);
+                jRBPostSQL.setSelected(false);
+            }
         }
     }
 

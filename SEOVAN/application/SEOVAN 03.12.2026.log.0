@@ -1,0 +1,576 @@
+dic 03, 2026 8:38:04 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 8:38:06 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 8:38:14 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 8:38:16 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 8:39:35 A. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_ERROR] SQL error or missing database (no such table: list_sourcelevel). Estado null
+dic 03, 2026 8:42:23 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 8:42:24 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 8:43:24 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 8:43:24 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 8:43:44 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 8:43:55 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 8:47:17 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 8:47:21 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 8:47:35 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 8:47:42 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 8:49:13 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 8:59:52 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 8:59:52 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 8:59:56 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 8:59:56 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 8:59:58 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 9:46:26 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 9:46:26 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 9:46:26 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 9:46:26 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 9:46:30 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 9:48:36 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 9:48:36 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 9:48:36 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 9:48:36 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 10:32:03 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 10:32:03 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 10:32:03 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 10:32:04 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 12:02:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 12:02:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 12:02:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 12:02:19 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 12:07:34 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 12:07:34 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 12:07:34 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 12:07:34 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 4:39:10 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 4:39:10 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 4:39:10 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 4:39:11 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 4:43:31 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 4:43:31 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 4:43:31 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 4:43:31 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:09:11 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:09:11 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:09:11 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:09:12 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:11:54 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:11:54 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:11:54 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:11:54 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:13:26 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:13:26 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:13:26 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 5:13:26 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 5:13:32 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:13:39 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at seovan.es.panels.JSourceAnalisysPanel.LoadAnalisisData(JSourceAnalisysPanel.java:1665)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ShowDataItem(PrincipalWindowTopComponent.java:834)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ReloadData(PrincipalWindowTopComponent.java:956)
+	at seovan.es.actions.ImportAction.actionPerformed(ImportAction.java:55)
+	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:174)
+	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:177)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.AbstractButton.doClick(AbstractButton.java:374)
+	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI.doClick(BasicMenuItemUI.java:981)
+	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI$Handler.mouseReleased(BasicMenuItemUI.java:1025)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 03, 2026 5:17:46 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:17:46 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:17:46 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:17:46 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:20:33 P. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 03, 2026 5:20:41 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:20:41 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:20:41 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:20:41 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:24:16 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:24:16 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:24:16 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 03, 2026 5:24:16 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 03, 2026 5:24:20 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:25:12 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at seovan.es.panels.JSourceAnalisysPanel.LoadAnalisisData(JSourceAnalisysPanel.java:1665)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ShowDataItem(PrincipalWindowTopComponent.java:833)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.jLastRegActionPerformed(PrincipalWindowTopComponent.java:543)
+	at seovan.es.generalmods.PrincipalWindowTopComponent$10.actionPerformed(PrincipalWindowTopComponent.java:396)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:299)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 03, 2026 5:25:13 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at seovan.es.panels.JSourceAnalisysPanel.LoadAnalisisData(JSourceAnalisysPanel.java:1665)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ShowDataItem(PrincipalWindowTopComponent.java:833)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.jFirstRegActionPerformed(PrincipalWindowTopComponent.java:520)
+	at seovan.es.generalmods.PrincipalWindowTopComponent$7.actionPerformed(PrincipalWindowTopComponent.java:348)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:299)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 03, 2026 5:27:11 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:27:11 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:27:11 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:27:12 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:27:23 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at seovan.es.panels.JSourceAnalisysPanel.LoadAnalisisData(JSourceAnalisysPanel.java:1665)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ShowDataItem(PrincipalWindowTopComponent.java:834)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ReloadData(PrincipalWindowTopComponent.java:957)
+	at seovan.es.actions.ImportAction.actionPerformed(ImportAction.java:56)
+	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:174)
+	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:177)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.AbstractButton.doClick(AbstractButton.java:374)
+	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI.doClick(BasicMenuItemUI.java:981)
+	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI$Handler.mouseReleased(BasicMenuItemUI.java:1025)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 03, 2026 5:27:31 P. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 03, 2026 5:27:39 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:27:39 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:27:39 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:27:40 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:31:07 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:31:07 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:31:07 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:31:07 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:31:14 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at seovan.es.panels.JSourceAnalisysPanel.LoadAnalisisData(JSourceAnalisysPanel.java:1665)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ShowDataItem(PrincipalWindowTopComponent.java:834)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ReloadData(PrincipalWindowTopComponent.java:957)
+	at seovan.es.actions.ImportAction.actionPerformed(ImportAction.java:56)
+	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:174)
+	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:177)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:300)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:299)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 03, 2026 5:31:25 P. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 03, 2026 5:31:49 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:31:49 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:31:49 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:31:49 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 5:32:30 P. M. org.netbeans.core.startup.TopLogging$AWTHandler uncaughtException
+GRAVE: null
+java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at seovan.es.panels.JSourceAnalisysPanel.LoadAnalisisData(JSourceAnalisysPanel.java:1665)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ShowDataItem(PrincipalWindowTopComponent.java:834)
+	at seovan.es.generalmods.PrincipalWindowTopComponent.ReloadData(PrincipalWindowTopComponent.java:957)
+	at seovan.es.actions.ImportAction.actionPerformed(ImportAction.java:56)
+	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:174)
+	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:177)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:300)
+	at java.desktop/java.awt.AWTEventMulticaster.mouseReleased(AWTEventMulticaster.java:299)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6391)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+dic 03, 2026 5:34:41 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:34:41 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:34:41 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:35:07 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:35:07 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:35:07 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:37:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:37:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:37:18 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:38:21 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:38:21 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:38:21 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:41:08 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:41:08 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:41:08 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 5:42:33 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 5:42:33 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 5:42:33 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 9:24:10 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 9:24:10 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 9:24:10 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 9:24:19 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 9:41:36 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 9:41:36 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 9:41:36 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 9:41:37 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 03, 2026 9:42:11 P. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 03, 2026 9:45:42 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 03, 2026 9:45:42 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 03, 2026 9:45:42 P. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 03, 2026 9:45:42 P. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026

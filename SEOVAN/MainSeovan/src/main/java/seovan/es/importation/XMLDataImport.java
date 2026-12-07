@@ -4,6 +4,7 @@
  */
 package seovan.es.importation;
 
+import beleris.es.finalbackgroundmanager.ProcessManagerService;
 import static beleris.es.finalinformationmanager.MainErrorManager.ShowDError;
 import beleris.es.finalprimaryclasses.CLAllObjectList;
 import beleris.es.finalutils.FileManagerGenerator;
@@ -15,17 +16,23 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.util.Set;
+import java.util.concurrent.ExecutionException;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import javax.swing.SwingWorker;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
 import org.openide.util.Exceptions;
+import org.openide.windows.TopComponent;
+import static org.openide.windows.WindowManager.getDefault;
 import org.w3c.dom.Document;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 import org.xml.sax.InputSource;
 import org.xml.sax.SAXException;
+import seovan.es.generalmods.PrincipalWindowTopComponent;
 
 /**
  *
@@ -47,27 +54,38 @@ public class XMLDataImport implements Serializable {
     public XMLDataImport() {
 
     }
+    java.awt.SecondaryLoop loop = java.awt.Toolkit.getDefaultToolkit().getSystemEventQueue().createSecondaryLoop();
 
     /**
      *
      * @param filepath
      */
+    @SuppressWarnings({"unchecked", "unchecked"})
     public XMLDataImport(String filepath) {
         try {
             RCA = FMG.readFile(filepath, StandardCharsets.UTF_8);
             String itemstoimport = SearchNumberofItems(RCA);
             XMLItemstoImport = Integer.parseInt(itemstoimport);
+
         } catch (IOException ex) {
             ShowDError(" No puedo acceder al fichero, error al cargar fichero XML");
         }
         if (XMLItemstoImport == 1) {
             doc = ImportFile(repairXML());
         } else {
-            ListofElements = ImportFiles(filepath, XMLItemstoImport);
+            ImportFiles(filepath, XMLItemstoImport, () -> {
+                loop.exit(); // Libera la espera cuando done() guarda los datos
+            }
+            );
+
+// 3. El código SE DETIENE AQUÍ hasta que done() llame a loop.exit(), pero la UI sigue viva
+            loop.enter();
+            ListofElements = ProcessManagerService.getDefault().getSharedData(CLAllObjectList.class);
         }
     }
 
-    String SearchNumberofItems(String texto) {
+    String SearchNumberofItems(String texto
+    ) {
         String result = "";
         // Cambia "_doc" por la cadena fija que estés buscando
         String regex = "<recordId>\\b(?!0000)\\d{4}";
@@ -204,18 +222,76 @@ public class XMLDataImport implements Serializable {
         this.doc = doc;
     }
 
-    private CLAllObjectList<Document> ImportFiles(String filepath, int elements) {
-        CLAllObjectList<Document> ListofElements = new CLAllObjectList<>();
-        InputSource tmpis = repairXML();
-        for (int ile = 1; ile <= elements; ile++) {
-            Document tmpDoc = ImportFile(tmpis);
-            ListofElements.add(tmpDoc);
-            tmpis = Refine(tmpis);
+    PrincipalWindowTopComponent GetActualTopComponent() {
+        Set<TopComponent> openTopComponents = getDefault().getRegistry().getOpened();
+        PrincipalWindowTopComponent ptc = null;
+        for (TopComponent stc : openTopComponents) {
+            if ("Ventana Principal".equals(stc.getName())) {
+                ptc = (PrincipalWindowTopComponent) stc;
+            }
+
         }
-        return ListofElements;
+        return ptc;
     }
 
-    InputSource Refine(InputSource tmpis) {
+    private void ImportFiles(String filepath, int elements, Runnable onExit) {
+        SwingWorker<CLAllObjectList<Document>, Integer> XMLworkerImporter = new SwingWorker<CLAllObjectList<Document>, Integer>() {
+            private Runnable alFinalizar;
+
+            public void XMLworkerImporter(Runnable alFinalizar) {
+                this.alFinalizar = alFinalizar;
+            }
+
+            @Override
+            protected CLAllObjectList<Document> doInBackground() throws Exception {
+                CLAllObjectList<Document> ListofElements = new CLAllObjectList<>();
+                PrincipalWindowTopComponent ptc = GetActualTopComponent();
+                if (ptc != null) {
+                    InputSource tmpis = repairXML();
+                    for (int ile = 1; ile <= elements; ile++) {
+                        Document tmpDoc = ImportFile(tmpis);
+                        ListofElements.add(tmpDoc);
+                        tmpis = Refine(tmpis);
+                        publish(ile*100/elements);
+
+                    }
+                }
+                return ListofElements;
+            }
+
+            @Override
+
+            protected void process(List<Integer> chunks) {
+                // ESTE MÉTODO SE EJECUTA EN EL HILO VISUAL (Actualiza la barra en tiempo real)
+                PrincipalWindowTopComponent ptc = GetActualTopComponent();
+                int actual = chunks.get(chunks.size() - 1);
+                ptc.getJProgress().setValue(actual);
+                ptc.getJProgress().setString(" Analizando e importando elementos XML ");
+            }
+
+            @Override
+            protected void done() {
+                PrincipalWindowTopComponent ptc = GetActualTopComponent();
+                ptc.getJProgress().setString("¡Importación completada!");
+                try {
+                    CLAllObjectList<Document> ListofElements = get();
+                    ProcessManagerService.getDefault().setSharedData(ListofElements);
+                    // Aquí vuelves a mostrar tu tabla o recargas los registros en el panel
+                } catch (InterruptedException | ExecutionException ex) {
+                    ShowDError("Error al procesar-refinar XML : " + ex.getLocalizedMessage());
+                }
+                if (onExit != null) {
+                    onExit.run();
+                }
+
+            }
+
+        };
+        ProcessManagerService.getDefault().enqueue("Importando elementos XML", elements, XMLworkerImporter);
+    }
+
+    InputSource Refine(InputSource tmpis
+    ) {
         InputSource rtmpis = null;
         String XMLBytefinal = "";
         rtmpis = tmpis;
@@ -236,6 +312,10 @@ public class XMLDataImport implements Serializable {
             ShowDError("Error al procesar-refinar XML : " + ex.getLocalizedMessage());
         }
         return rtmpis;
+    }
+
+    void ProcessImportedData() {
+        ListofElements = ProcessManagerService.getDefault().getSharedData(CLAllObjectList.class);
     }
 
     /**
