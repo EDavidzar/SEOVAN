@@ -587,7 +587,7 @@ public final class PrincipalWindowTopComponent extends TopComponent implements P
     private XMLDataImport XMLDI = null;
     String XMLTemplate = "";
     String ProgramPath = "";
-    String Version = "5.0.4";
+    String Version = "5.0.7";
     String sTheTitle = "SEOVAN " + Version + "b beta (c) Emilio David Diaus Lopez 2023-2026";
     String XMLHeader = """
                        <?xml version='1.0' encoding='UTF-8' ?>
