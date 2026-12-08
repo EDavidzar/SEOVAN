@@ -499,6 +499,7 @@ public final class PrincipalWindowTopComponent extends TopComponent implements P
         JSEP.CreateEvaluationDataItem(IndexDataTotal + 1);
         IndexDataTotal++;
         IndexItemSource = IndexDataTotal;
+        ShowDataItem(IndexItemSource);
     }//GEN-LAST:event_jBCreateRegActionPerformed
 
     private void jBUpdateRegActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBUpdateRegActionPerformed
@@ -514,6 +515,9 @@ public final class PrincipalWindowTopComponent extends TopComponent implements P
             JSAP.DBDeleteAnalRecord(IndexItemSource);
             JSEP.DBDeleteEvalRecord(IndexItemSource);
         }
+        IndexItemSource--;
+        IndexDataTotal--;
+        ShowDataItem(IndexItemSource);
     }//GEN-LAST:event_jBAnalDeleteRegActionPerformed
 
     private void jFirstRegActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jFirstRegActionPerformed
@@ -969,6 +973,10 @@ public final class PrincipalWindowTopComponent extends TopComponent implements P
      */
     public void ReloadData() {
         setIndexDataTotal(getRecordsCount());
+        getJProgress().setString("Proceso");
+        getJProgress().setValue(0);
+        repaint();
+        getJProgress().repaint();
         ShowDataItem(IndexItemSource);
     }
 

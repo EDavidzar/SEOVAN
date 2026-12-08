@@ -1327,43 +1327,29 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
      * @param itmpIndexItemSource
      */
     public void DBDeleteAnalRecord(int itmpIndexItemSource) {
-        String elements_autorithies, elements_contents, elements_evaluation, elements_identification,
-                elements_sourceapp, elements_classte, elements_tipification;
-
-        CLAllObjectList<String> InParameters = new CLAllObjectList<>();
-        CLAllObjectList<String> OutParameters = new CLAllObjectList<>();
-        //CLAllObjectList<CL_DBCV> DBParameters = new CLAllObjectList<>();
+        String elements_authorities, elements_contents, elements_evaluation, elements_identification,
+                elements_sourceapp, elements_classte, elements_tipification, elements_record;
 
         String sElement = String.valueOf(itmpIndexItemSource);
-        DBMSAP.SelectManyResults("desidaniespsources.elements_record", "idelements_record", sElement, InParameters, OutParameters);
 
-        elements_autorithies = OutParameters.get(0);
-        elements_contents = OutParameters.get(1);
-        elements_evaluation = OutParameters.get(2);
-        elements_identification = OutParameters.get(3);
-        elements_sourceapp = OutParameters.get(4);
-        elements_classte = OutParameters.get(5);
-        elements_tipification = OutParameters.get(6);
-        OutParameters.get(7);
+        elements_authorities = sElement;
+        elements_contents = sElement;
+        elements_evaluation = sElement;
+        elements_identification = sElement;
+        elements_sourceapp = sElement;
+        elements_classte = sElement;
+        elements_tipification = sElement;
+        elements_record = sElement;
+        //OutParameters.get(8);
 
-        InParameters.add("elements_autorithies");
-        InParameters.add("elements_contents");
-        InParameters.add("elements_evaluation");
-        InParameters.add("elements_identification");
-        InParameters.add("elements_sourceapp");
-        InParameters.add("elements_classtem");
-        InParameters.add("elements_tipification");
-        InParameters.add("elements_record");
-
-        DBMSAP.DeleteDataTable("desidaniespsources.elements_record", new CL_DBCV("idelements_record", elements_autorithies));
-        DBMSAP.DeleteDataTable("desidaniespsources.autorithies", new CL_DBCV("id_autorithies", elements_autorithies));
-        DBMSAP.DeleteDataTable("desidaniespsources.contents", new CL_DBCV("id_contents", elements_contents));
-        DBMSAP.DeleteDataTable("desidaniespsources.evaluation", new CL_DBCV("id_evaluation", elements_evaluation));
-        DBMSAP.DeleteDataTable("desidaniespsources.identification", new CL_DBCV("id_identification", elements_identification));
-        DBMSAP.DeleteDataTable("desidaniespsources.sourceapp", new CL_DBCV("id_sourceapp", elements_sourceapp));
-        DBMSAP.DeleteDataTable("desidaniespsources.classte", new CL_DBCV("id_classte", elements_classte));
-        DBMSAP.DeleteDataTable("desidaniespsources.tipification", new CL_DBCV("id_tipification", elements_tipification));
-
+        DBMSAP.DeleteDataTable("authorities", new CL_DBCV("id_authorities", elements_authorities));
+        DBMSAP.DeleteDataTable("contents", new CL_DBCV("id_contents", elements_contents));
+        DBMSAP.DeleteDataTable("evaluation", new CL_DBCV("id_evaluation", elements_evaluation));
+        DBMSAP.DeleteDataTable("identification", new CL_DBCV("id_identification", elements_identification));
+        DBMSAP.DeleteDataTable("sourceapplication", new CL_DBCV("id_sourceapplication", elements_sourceapp));
+        DBMSAP.DeleteDataTable("temclass", new CL_DBCV("id_temclass", elements_classte));
+        DBMSAP.DeleteDataTable("tipification", new CL_DBCV("id_tipification", elements_tipification));
+        DBMSAP.DeleteDataTable("elements_record", new CL_DBCV("idelements_record", elements_record));
         if (DBMSAP.isbError()) {
             ShowDError("Error al borrar datos en las tablas del registro : " + sElement);
         } else {
@@ -1477,7 +1463,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         if (DBMSAP.isbError()) {
             ShowDError("Error al introducir datos en la tabla : " + "tipification");
         }
-        /*elements_autorithies = DBMSAP.getLastRow("desidaniespsources.tautorithies");
+        /*elements_authorities = DBMSAP.getLastRow("desidaniespsources.tautorithies");
         elements_contents = DBMSAP.getLastRow("desidaniespsources.tcontents");
         elements_evaluation = DBMSAP.getLastRow("desidaniespsources.tevaluation");
         elements_identification = DBMSAP.getLastRow("desidaniespsources.tidentification");
@@ -1518,7 +1504,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         String sElement = String.valueOf(iIndexItem);
 
         //LoadAnalisisData(iIndexItem);
-        //int elements_autorithies, elements_contents, elements_evaluation, elements_identification, elements_sourceapp, elements_classtem, elements_tipification;
+        //int elements_authorities, elements_contents, elements_evaluation, elements_identification, elements_sourceapp, elements_classtem, elements_tipification;
         DBParameters.add(new CL_DBCV("pricauthor", getjMainAuthor().getText()));
         DBParameters.add(new CL_DBCV("otherauthor", getjOtherAuthor().getText()));
         DBMSAP.UpdateDatainDB("authorities", DBParameters, "id_authorities", sElement);
@@ -1600,7 +1586,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
         /*
 
 
-        elements_autorithies = DBMSAP.getLastRow("desidaniespsources.tautorithies");
+        elements_authorities = DBMSAP.getLastRow("desidaniespsources.tautorithies");
         elements_contents = DBMSAP.getLastRow("desidaniespsources.tcontents");
         elements_evaluation = DBMSAP.getLastRow("desidaniespsources.tevaluation");
         elements_identification = DBMSAP.getLastRow("desidaniespsources.tidentification");
@@ -1611,7 +1597,7 @@ public class JSourceAnalisysPanel extends javax.swing.JPanel {
 
         DBParameters.clear();
 
-        DBParameters.add(new CL_DBCV("elements_autorithies", Integer.toString(elements_autorithies)));
+        DBParameters.add(new CL_DBCV("elements_authorities", Integer.toString(elements_authorities)));
         DBParameters.add(new CL_DBCV("elements_contents", Integer.toString(elements_contents)));
         DBParameters.add(new CL_DBCV("elements_evaluation", Integer.toString(elements_evaluation)));
         DBParameters.add(new CL_DBCV("elements_identification", Integer.toString(elements_identification)));

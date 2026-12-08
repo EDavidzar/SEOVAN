@@ -30,6 +30,7 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
                 jRBSQLLiteSel.setSelected(true);
                 jRBMySQLsel.setSelected(false);
                 jRBPostSQL.setSelected(false);
+                jAuthtPanel.setVisible(false);
             }
             case FDBMan.DB_PostgreSQL_Selected: {
                 jRBPostSQL.setSelected(true);
@@ -60,7 +61,7 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
         jRBSQLLiteSel = new javax.swing.JRadioButton();
         jRBPostSQL = new javax.swing.JRadioButton();
         jLabel1 = new javax.swing.JLabel();
-        jPanel3 = new javax.swing.JPanel();
+        jAuthtPanel = new javax.swing.JPanel();
         jPanel4 = new javax.swing.JPanel();
         jLabel3 = new javax.swing.JLabel();
         JTFUserDB = new javax.swing.JTextField();
@@ -126,11 +127,11 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
         gridBagConstraints.insets = new java.awt.Insets(5, 5, 5, 5);
         add(jPanel1, gridBagConstraints);
 
-        jPanel3.setBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)), org.openide.util.NbBundle.getMessage(DialogOptionsPanel.class, "DialogOptionsPanel.jPanel3.border.title"), javax.swing.border.TitledBorder.CENTER, javax.swing.border.TitledBorder.DEFAULT_POSITION)); // NOI18N
-        jPanel3.setMaximumSize(new java.awt.Dimension(500, 300));
-        jPanel3.setMinimumSize(new java.awt.Dimension(500, 300));
-        jPanel3.setPreferredSize(new java.awt.Dimension(500, 300));
-        jPanel3.setLayout(new java.awt.GridBagLayout());
+        jAuthtPanel.setBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)), org.openide.util.NbBundle.getMessage(DialogOptionsPanel.class, "DialogOptionsPanel.jAuthtPanel.border.title"), javax.swing.border.TitledBorder.CENTER, javax.swing.border.TitledBorder.DEFAULT_POSITION)); // NOI18N
+        jAuthtPanel.setMaximumSize(new java.awt.Dimension(500, 300));
+        jAuthtPanel.setMinimumSize(new java.awt.Dimension(500, 300));
+        jAuthtPanel.setPreferredSize(new java.awt.Dimension(500, 300));
+        jAuthtPanel.setLayout(new java.awt.GridBagLayout());
 
         jPanel4.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
         jPanel4.setMaximumSize(new java.awt.Dimension(300, 200));
@@ -203,7 +204,7 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 1;
         gridBagConstraints.insets = new java.awt.Insets(10, 10, 10, 10);
-        jPanel3.add(jPanel4, gridBagConstraints);
+        jAuthtPanel.add(jPanel4, gridBagConstraints);
 
         jLabel2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         org.openide.awt.Mnemonics.setLocalizedText(jLabel2, org.openide.util.NbBundle.getMessage(DialogOptionsPanel.class, "DialogOptionsPanel.jLabel2.text")); // NOI18N
@@ -213,14 +214,14 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
         gridBagConstraints.ipadx = 59;
         gridBagConstraints.anchor = java.awt.GridBagConstraints.NORTHWEST;
         gridBagConstraints.insets = new java.awt.Insets(5, 5, 5, 5);
-        jPanel3.add(jLabel2, gridBagConstraints);
+        jAuthtPanel.add(jLabel2, gridBagConstraints);
 
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 1;
         gridBagConstraints.gridwidth = 2;
         gridBagConstraints.insets = new java.awt.Insets(5, 5, 5, 5);
-        add(jPanel3, gridBagConstraints);
+        add(jAuthtPanel, gridBagConstraints);
     }// </editor-fold>//GEN-END:initComponents
 
     private void JTFUserDBAcciondeTeclas(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_JTFUserDBAcciondeTeclas
@@ -340,13 +341,13 @@ public class DialogOptionsPanel extends javax.swing.JPanel {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JPasswordField JTFDBPass;
     private javax.swing.JTextField JTFUserDB;
+    private javax.swing.JPanel jAuthtPanel;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
-    private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
     private javax.swing.JRadioButton jRBMySQLsel;
     private javax.swing.JRadioButton jRBPostSQL;

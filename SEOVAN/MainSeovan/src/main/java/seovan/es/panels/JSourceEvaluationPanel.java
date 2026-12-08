@@ -2162,36 +2162,16 @@ public class JSourceEvaluationPanel extends javax.swing.JPanel {
      * @param itmpIndexItemSource
      */
     public void DBDeleteEvalRecord(int itmpIndexItemSource) {
-        // String eval_element_actuality, eval_element_authority, eval_element_objetivity, eval_element_publication,
-//                eval_element_quality, eval_element_relevance, eval_element_theweb;
-
-        /// CLAllObjectList<String> InParameters = new CLAllObjectList<>();
-        // CLAllObjectList<String> OutParameters = new CLAllObjectList<>();
-        //CLAllObjectList<CL_DBCV> DBParameters = new CLAllObjectList<>();
+       
         String sElement = String.valueOf(itmpIndexItemSource);
 
-        //  InParameters.add("actuality");
-        //  InParameters.add("authority");
-        //  InParameters.add("objetivity");
-        //   InParameters.add("publication");
-        // //  InParameters.add("quality");
-        //  InParameters.add("relevance");
-        //   InParameters.add("theweb");
-        // DBMSAP.SelectManyResults("desidaniespsources.elements_record", "idelements_record", sElement, InParameters, OutParameters);
-        //  eval_element_actuality = OutParameters.get(0);
-        // eval_element_authority = OutParameters.get(1);
-        // eval_element_objetivity = OutParameters.get(2);
-        //  eval_element_publication = OutParameters.get(3);
-        // eval_element_quality = OutParameters.get(4);
-        //  eval_element_relevance = OutParameters.get(5);
-        // eval_element_theweb = OutParameters.get(6);
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.actuality", new CL_DBCV("id_autorithies", sElement));
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.authority", new CL_DBCV("id_contents", sElement));
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.objetivity", new CL_DBCV("id_evaluation", sElement));
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.publication", new CL_DBCV("id_identification", sElement));
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.quality", new CL_DBCV("id_sourceapp", sElement));
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.relevance", new CL_DBCV("id_classte", sElement));
-        DBMSAP.DeleteDataTable("sourcesevalprotocol.theweb", new CL_DBCV("id_tipification", sElement));
+        DBMSEP.DeleteDataTable("actuality", new CL_DBCV("id_actuality", sElement));
+        DBMSEP.DeleteDataTable("authority", new CL_DBCV("id_authority", sElement));
+        DBMSEP.DeleteDataTable("objetivity", new CL_DBCV("id_objetivity", sElement));
+        DBMSEP.DeleteDataTable("publication", new CL_DBCV("id_publication", sElement));
+        DBMSEP.DeleteDataTable("quality", new CL_DBCV("id_quality", sElement));
+        DBMSEP.DeleteDataTable("relevance", new CL_DBCV("id_relevance", sElement));
+        DBMSEP.DeleteDataTable("theweb", new CL_DBCV("id_theweb", sElement));
         if (DBMSEP.isbError()) {
             ShowDError("Error al borrar datos en las tablas del registro : " + sElement);
         } else {

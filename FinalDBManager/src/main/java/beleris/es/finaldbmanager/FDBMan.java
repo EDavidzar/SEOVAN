@@ -302,29 +302,30 @@ public class FDBMan {
 
     /**
      *
-     * @param sTmpDBTable
-     * @param sFieldtoSearch
+     * @param sTmpDataBase
+     * @param idTable
      * @param sFieldValuetoSearch
      * @param DBParametersEnter
      * @param DBParametersReturn
      */
-    public void SelectManyResults(String sTmpDBTable, String sFieldtoSearch, String sFieldValuetoSearch, CLAllObjectList<String> DBParametersEnter, CLAllObjectList<String> DBParametersReturn) {
+    public void SelectManyResults(String sTmpDataBase, String idTable, String sFieldValuetoSearch, CLAllObjectList<String> DBParametersEnter, CLAllObjectList<String> DBParametersReturn) {
 
         switch (getDbusingpar()) {
 
             case DB_MYSQL_Selected -> {
-                MySQL_SelectManyResults(sTmpDBTable, sFieldtoSearch, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
+                MySQL_SelectManyResults(sTmpDataBase, idTable, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
             }
             case DB_PostgreSQL_Selected -> {
-                PostgreSQL_SelectManyResults(sTmpDBTable, sFieldtoSearch, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
+                PostgreSQL_SelectManyResults(sTmpDataBase, idTable, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
             }
             case DB_SQLite_Selected -> {
 
-                SQLite_SelectManyResults(sTmpDBTable, sFieldtoSearch, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
+                SQLite_SelectManyResults(sTmpDataBase, idTable, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
             }
             default -> {
-                MySQL_SelectManyResults(sTmpDBTable, sFieldtoSearch, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
+                MySQL_SelectManyResults(sTmpDataBase, idTable, sFieldValuetoSearch, DBParametersEnter, DBParametersReturn);
             }
+
         }
     }
 
@@ -445,8 +446,8 @@ public class FDBMan {
             stsSQL_Statement.setString(1, sFieldValuetoSearch);
             //  rsCResSet = stsSQL_Statement.executeQuery(sSQLQueryStr);
             setRsCResSet(stsSQL_Statement.executeQuery());
-            if (getRsCResSet().next()) {
-                if (DBParametersEnter != null) {
+            if (DBParametersEnter != null) {
+                if (getRsCResSet().next()) {
                     String DBCampo = null, sDBSetResult = null;
                     int iindex = 1, iLastpar = 0;
                     iLastpar = DBParametersEnter.size();
@@ -1133,17 +1134,24 @@ public class FDBMan {
     /**
      *
      * @param sTempDBTable
-     * @param Campo
+     * @param DatafromRowToDelete
      */
-    public void SQLite_DeleteDataTable(String sTempDBTable, CL_DBCV Campo) {
+    public void SQLite_DeleteDataTable(String sTempDBTable, CL_DBCV DatafromRowToDelete) {
         try {
-            var sSQLite_Statement = "DELETE FROM " + sTempDBTable + " WHERE " + Campo.getsTableDBField() + " = ?;";
+            var sSQLite_Statement = "DELETE FROM " + sTempDBTable + " WHERE " + DatafromRowToDelete.getsTableDBField() + " = ?;";
+            String sResetSeqSQL = "UPDATE sqlite_sequence SET seq = COALESCE((SELECT MAX(\"" + DatafromRowToDelete.getsTableDBField() + "\") FROM \"" + sTempDBTable + "\"), 0) WHERE name = ?";
             //cnConn = DriverManager.getConnection(SQLite_ServerName + sDBName);
-            var stmt = cnConn.createStatement();
+            var stmtDelete = cnConn.prepareStatement(sSQLite_Statement);
+            var stmtSeq = cnConn.prepareStatement(sResetSeqSQL);
             // create a new table
-            stmt.executeQuery(sSQLite_Statement);
+            stmtDelete.setString(1, DatafromRowToDelete.getsValue());
+            int irowsDeleted = stmtDelete.executeUpdate();
+            if (irowsDeleted > 0) {
+                stmtSeq.setString(1, sTempDBTable);
+                stmtSeq.executeUpdate();
+            }
         } catch (SQLException ex) {
-            ShowSQLExceptionError(ex, " Error al borrar datos de la tabla:" + sTempDBTable);
+            ShowSQLExceptionError(ex, " Error al borrar datos de la tabla:" + sTempDBTable + " " + ex.getLocalizedMessage());
         }
 
     }

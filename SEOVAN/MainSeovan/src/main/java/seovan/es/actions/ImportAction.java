@@ -65,8 +65,9 @@ public final class ImportAction implements ActionListener {
                 }
                 );
                 loop.enter();
-
+               
                 ptc.ReloadData();
+
             }
         }
 

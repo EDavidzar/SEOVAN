@@ -1,0 +1,104 @@
+dic 08, 2026 11:01:27 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro 53 borrado.
+dic 08, 2026 11:01:28 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro elioinado correctamente.
+dic 08, 2026 11:01:45 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 08, 2026 11:02:00 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:02:00 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:02:00 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 08, 2026 11:02:00 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:02:25 A. M. beleris.es.finaldbmanager.FDBMan ShowSQLExceptionError
+GRAVE: [SQLITE_CONSTRAINT_FOREIGNKEY] A foreign key constraint failed (FOREIGN KEY constraint failed). Estado null
+dic 08, 2026 11:04:56 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:04:56 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:04:56 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 08, 2026 11:04:56 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 08, 2026 11:04:59 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:05:44 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: Está seguro de que quiere borrar el registro 53 
+dic 08, 2026 11:05:46 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro 53 borrado.
+dic 08, 2026 11:05:47 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro elioinado correctamente.
+dic 08, 2026 11:05:57 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 08, 2026 11:09:34 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:09:34 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:09:34 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 08, 2026 11:09:34 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 08, 2026 11:09:36 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:13:55 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:13:55 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:13:55 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 08, 2026 11:13:55 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:14:01 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: Está seguro de que quiere borrar el registro 53 
+dic 08, 2026 11:19:12 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro 53 borrado.
+dic 08, 2026 11:19:28 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro elioinado correctamente.
+dic 08, 2026 11:33:30 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:33:30 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:33:30 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 08, 2026 11:33:30 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 08, 2026 11:33:32 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:34:06 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: Está seguro de que quiere borrar el registro 53 
+dic 08, 2026 11:34:16 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro 53 borrado.
+dic 08, 2026 11:34:21 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro elioinado correctamente.
+dic 08, 2026 11:34:30 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 08, 2026 11:36:57 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:36:57 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:36:57 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: No existe archivo de configuración...
+dic 08, 2026 11:36:57 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Procedimiento de autoinstalación...
+dic 08, 2026 11:37:00 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:37:45 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: Está seguro de que quiere borrar el registro 53 
+dic 08, 2026 11:37:47 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro 53 borrado.
+dic 08, 2026 11:37:50 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowDInfo
+INFORMACIÓN: Registro elioinado correctamente.
+dic 08, 2026 11:38:32 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
+dic 08, 2026 11:40:41 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Iniciando verificación del sistema...
+dic 08, 2026 11:40:41 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: comprobación de la configuración...
+dic 08, 2026 11:40:41 A. M. beleris.es.finalinformationmanager.MainErrorManager ShowInfo
+INFORMACIÓN: Leyendo configuración del programa...
+dic 08, 2026 11:40:41 A. M. seovan.es.generalmods.PrincipalWindowTopComponent componentOpened
+INFORMACIÓN: SEOVAN 5.0.4b beta (c) Emilio David Diaus Lopez 2023-2026
+dic 08, 2026 11:40:46 A. M. beleris.es.finalinformationmanager.MainErrorManager AcceptInformation
+INFORMACIÓN: ¿Está seguro de que quiere salir del programa?
